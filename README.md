@@ -1,0 +1,1 @@
+Blog platform (separate client and server). See /client and /server folders.
